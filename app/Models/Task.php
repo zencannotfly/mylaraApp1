@@ -6,10 +6,12 @@ use Illuminate\Database\Eloquent\Model;
 
 class Task extends Model
 {
-    protected $fillable = [
+    protected $fillable = 
+    [
         'date',
         'title',
         'description',
+        'is_completed',
 
-    ]
+    ];
 }
